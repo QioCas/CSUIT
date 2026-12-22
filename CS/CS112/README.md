@@ -18,7 +18,7 @@
 ## Cấu trúc thư mục
 
 ```
-├── homework-solutions/
+├── assignments/
 │   └── Group 1/
 │       └── problem-1
 │       └── problem-2
@@ -28,10 +28,10 @@
 │       └── problem-2
 │       └── ...
 │   └── ...
-├── lecture-materials/
+├── slides/
 │   └── ...
 ├── README.md
 ```
 
-- `homework-solutions/` chứa lời giải cho bài tập của các nhóm khác.
-- `lecture-materials` chứa tài liệu về chủ đề thảo luận của nhóm mình.
+- `assignments/` chứa lời giải cho bài tập của các nhóm khác.
+- `slides/` chứa tài liệu về chủ đề thảo luận của nhóm mình.

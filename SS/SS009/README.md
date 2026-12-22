@@ -1,3 +1,5 @@
-# Chủ nghĩa xã hội Khoa học
+# SS009 - Chủ nghĩa xã hội khoa học
 
-Tài liệu trong thư mục `CHXHKH` được biên soạn bởi [Asamai](https://github.com/BaoQuyDinhTan) và những người bạn.
+**Học kỳ:** 2 / 2024-2025
+
+Tài liệu trong thư mục `notes` được biên soạn bởi [Asamai](https://github.com/BaoQuyDinhTan) và những người bạn.
