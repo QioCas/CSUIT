@@ -26,7 +26,7 @@ Mỗi môn nằm ở `<tiền tố>/<mã môn>/<mục>/`, ví dụ `IT/IT007/sli
 | `quizzes`     | Câu hỏi trắc nghiệm ngắn                         |
 | `project`     | Đồ án môn học                                    |
 | `exams`       | Đề thi và tài liệu ôn thi                        |
-| `lab-exams`   | Thi thực hành (IT002)                            |
+| `lab-exams`   | Thi thực hành                                    |
 
 ## Danh sách môn học
 
