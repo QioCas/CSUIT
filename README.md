@@ -78,6 +78,7 @@ Danh sách được liệt kê theo từng học kỳ.
 
 ### Học kỳ 1 / 2026-2027
 
-| Mã môn            | Tên môn học                   | Ghi chú     |
-| ----------------- | ----------------------------- | ----------- |
-| [CS313](CS/CS313) | Khai thác dữ liệu và ứng dụng | Đã cập nhật |
+| Mã môn               | Tên môn học                   | Ghi chú     |
+| -------------------- | ----------------------------- | ----------- |
+| [CS313](CS/CS313)    | Khai thác dữ liệu và ứng dụng | Đã cập nhật |
+| [TLH025](TLH/TLH025) | Tâm lý học nhân cách          | Đã cập nhật |
