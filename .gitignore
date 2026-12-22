@@ -1,0 +1,25 @@
+# LaTeX build files
+*.aux
+*.log
+*.toc
+*.nav
+*.snm
+*.out
+!test.out
+*.vrb
+*.dvi
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+_minted*/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
