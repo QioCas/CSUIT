@@ -16,18 +16,17 @@ Và mình là QioCas, một sinh viên ngành Khoa học Máy tính Khóa 19 tr�
 
 Mỗi môn nằm ở `<tiền tố>/<mã môn>/<mục>/`, ví dụ `IT/IT007/slides/`. Môn nào có tài liệu loại nào thì mới có mục đó.
 
-| Mục                 | Nội dung                                         |
-| ------------------- | ------------------------------------------------ |
-| `slides`            | Slide bài giảng, slide thuyết trình của các nhóm |
-| `references`        | Đề cương, giáo trình, tài liệu tham khảo         |
-| `notes`             | Ghi chép bài giảng                               |
-| `assignments`       | Bài tập lý thuyết, bài tập về nhà                |
-| `labs`              | Bài thực hành, chia theo từng buổi lab           |
-| `notes-assignments` | Ghi chép kèm bài tập theo từng buổi (CS116)      |
-| `quizzes`           | Câu hỏi trắc nghiệm ngắn                         |
-| `project`           | Đồ án môn học                                    |
-| `exams`             | Đề thi và tài liệu ôn thi                        |
-| `lab-exams`         | Thi thực hành (IT002)                            |
+| Mục           | Nội dung                                         |
+| ------------- | ------------------------------------------------ |
+| `slides`      | Slide bài giảng, slide thuyết trình của các nhóm |
+| `references`  | Đề cương, giáo trình, tài liệu tham khảo         |
+| `notes`       | Ghi chép bài giảng                               |
+| `assignments` | Bài tập lý thuyết, bài tập về nhà                |
+| `labs`        | Bài thực hành, chia theo từng buổi lab           |
+| `quizzes`     | Câu hỏi trắc nghiệm ngắn                         |
+| `project`     | Đồ án môn học                                    |
+| `exams`       | Đề thi và tài liệu ôn thi                        |
+| `lab-exams`   | Thi thực hành (IT002)                            |
 
 ## Danh sách môn học
 
