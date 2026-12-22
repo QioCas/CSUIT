@@ -23,3 +23,8 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
+
+# Copyrighted book chapters, kept locally only
+TLH/TLH025/references/*
+!TLH/TLH025/references/README.md
+!TLH/TLH025/references/Đề cương - Đề thi sơ bộ.pdf
