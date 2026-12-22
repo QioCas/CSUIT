@@ -59,3 +59,9 @@ Danh sách được liệt kê theo từng học kỳ.
 | CS221  | Xử lý ngôn ngữ tự nhiên       | Đã cập nhật |
 | CS231  | Nhập môn thị giác máy tính    | Đã cập nhật |
 | SS008  | Kinh tế chính trị Mác - Lênin | Đã cập nhật |
+
+### Học kỳ 1 / 2026-2027
+
+| Mã môn | Tên môn học                   | Ghi chú     |
+| ------ | ----------------------------- | ----------- |
+| CS313  | Khai thác dữ liệu và ứng dụng | Đã cập nhật |
