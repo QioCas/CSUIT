@@ -80,7 +80,7 @@ Danh sách được liệt kê theo từng học kỳ.
 
 | Mã môn               | Tên môn học                          | Ghi chú       |
 | -------------------- | ------------------------------------ | ------------- |
-| CS222                | Xử lý ngôn ngữ tự nhiên nâng cao     | Chưa cập nhật |
+| [CS222](CS/CS222)    | Xử lý ngôn ngữ tự nhiên nâng cao     | Đã cập nhật   |
 | [CS313](CS/CS313)    | Khai thác dữ liệu và ứng dụng        | Đã cập nhật   |
 | CS331                | Thị giác máy tính nâng cao           | Chưa cập nhật |
 | CS519                | Phương pháp luận nghiên cứu khoa học | Chưa cập nhật |
