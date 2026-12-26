@@ -82,7 +82,7 @@ Danh sách được liệt kê theo từng học kỳ.
 | -------------------- | ------------------------------------ | ------------- |
 | [CS222](CS/CS222)    | Xử lý ngôn ngữ tự nhiên nâng cao     | Đã cập nhật   |
 | [CS313](CS/CS313)    | Khai thác dữ liệu và ứng dụng        | Đã cập nhật   |
-| CS331                | Thị giác máy tính nâng cao           | Chưa cập nhật |
+| [CS331](CS/CS331)    | Thị giác máy tính nâng cao           | Đã cập nhật   |
 | CS519                | Phương pháp luận nghiên cứu khoa học | Chưa cập nhật |
 | SE104                | Nhập môn Công nghệ phần mềm          | Chưa cập nhật |
 | SS003                | Tư tưởng Hồ Chí Minh                 | Chưa cập nhật |
